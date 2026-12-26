@@ -1,0 +1,238 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+
+    background:
+        radial-gradient(circle at 50% 0%, #641414 0%, transparent 40%),
+        linear-gradient(135deg, #080b14, #101b30 55%, #080b14);
+
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.titulo h3 {
+    display: inline-block;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffffff;
+    background: #e62429;
+    padding: 12px 25px;
+    margin-bottom: 22px;
+    letter-spacing: 3px;
+
+    box-shadow: 0 0 25px rgba(230, 36, 41, 0.5);
+}
+
+.subtitulo h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 21px;
+    color: #e5eaf3;
+    margin-bottom: 45px;
+    text-shadow: 0 0 12px rgba(40, 120, 255, 0.5);
+}
+
+/* CARTÃO DAS PERGUNTAS */
+
+.pergunta1,
+.pergunta2,
+.pergunta3,
+.pergunta4,
+.pergunta5,
+.pergunta6,
+.pergunta7,
+.pergunta8,
+.pergunta9,
+.pergunta10,
+#mensagemErro {
+
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px 30px;
+
+    background: linear-gradient(145deg, #17243b, #0d1423);
+
+    border: 2px solid #e62429;
+    border-radius: 15px;
+
+    box-shadow:
+        0 0 20px rgba(230, 36, 41, 0.15),
+        0 10px 35px rgba(0, 0, 0, 0.5);
+
+    color: #ffffff;
+}
+
+/* PERGUNTAS */
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* ÁREA DAS RESPOSTAS */
+
+.respostas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* BOTÕES */
+
+.resposta {
+    min-height: 75px;
+    padding: 15px;
+
+    border: 2px solid #344c70;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #1b2d49, #101a2c);
+
+    color: #ffffff;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.resposta:hover:not(:disabled) {
+    background: linear-gradient(135deg, #c51d25, #e62429);
+    border-color: #ff5258;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 5px 20px rgba(230, 36, 41, 0.4);
+}
+
+.resposta:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* RESPOSTA CERTA */
+
+.resposta.certa {
+    background: #176b43;
+    border-color: #43e69a;
+    color: white;
+
+    box-shadow: 0 0 15px rgba(67, 230, 154, 0.3);
+}
+
+/* RESPOSTA ERRADA */
+
+.resposta.errada {
+    background: #a51722;
+    border-color: #ff5258;
+    color: white;
+
+    box-shadow: 0 0 15px rgba(230, 36, 41, 0.3);
+}
+
+/* MENSAGEM DE ERRO */
+
+#mensagemErro {
+    display: none;
+    max-width: 500px;
+    margin: 40px auto;
+    border-color: #e62429;
+}
+
+#mensagemErro h2 {
+    color: #ff5258;
+    margin-bottom: 15px;
+}
+
+#mensagemErro p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #dce4f2;
+}
+
+/* BOTÃO TENTE NOVAMENTE */
+
+#mensagemErro button {
+    padding: 15px 30px;
+
+    background: #e62429;
+    color: white;
+
+    border: 2px solid #ff5258;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#mensagemErro button:hover {
+    background: #a9151d;
+    transform: scale(1.05);
+
+    box-shadow: 0 0 20px rgba(230, 36, 41, 0.5);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    .titulo h3 {
+        font-size: 19px;
+        letter-spacing: 1px;
+    }
+
+    .subtitulo h1 {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 15px;
+    }
+
+    .pergunta1,
+    .pergunta2,
+    .pergunta3,
+    .pergunta4,
+    .pergunta5,
+    .pergunta6,
+    .pergunta7,
+    .pergunta8,
+    .pergunta9,
+    .pergunta10 {
+        padding: 30px 18px;
+    }
+
+    .respostas {
+        grid-template-columns: 1fr;
+    }
+
+    .resposta {
+        min-height: 60px;
+    }
+}

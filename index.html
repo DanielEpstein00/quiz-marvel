@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz Harry Potter</title>
+</head>
+
+<body>
+
+    <div class="titulo">
+        <h3>Quiz Marvel</h3>
+    </div>
+
+    <div class="subtitulo">
+        <h1>Quão bom é o seu conhecimento sobre o universo Marvel?</h1>
+    </div>
+
+    <div class="pergunta1">
+
+    <h2>1 - Qual era o nome da entidade cósmica que criou o universo Marvel na primeira representação de sua origem?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Eternidade</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">The One Above All</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Tribunal Vivo</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Beyonder</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 2 -->
+<div class="pergunta2" id="pergunta2" style="display: none;">
+
+    <h2>2 - Qual era o nome original do vilão que posteriormente ficou conhecido como Kang, o Conquistador?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Nathaniel Richards II</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Nathaniel Richards</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Victor von Doom</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Immortus Prime</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 3 -->
+<div class="pergunta3" id="pergunta3" style="display: none;">
+
+    <h2>3 - Qual foi o nome da primeira entidade a portar a Força Fênix na história dos quadrinhos Marvel?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Jean Grey</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Rachel Summers</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Ferom</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Hope Summers</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 4 -->
+<div class="pergunta4" id="pergunta4" style="display: none;">
+
+    <h2>4 - Qual é o nome da raça alienígena responsável pela criação dos simbiontes na mitologia Marvel?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Celestiais</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Klyntar</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Skrulls</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Shi'ar</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 5 -->
+<div class="pergunta5" id="pergunta5" style="display: none;">
+
+    <h2>5 - Qual personagem foi responsável por derrotar o Beyonder original na saga Guerras Secretas II?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Doutor Estranho</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Galactus</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Molecule Man</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Tribunal Vivo</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 6 -->
+<div class="pergunta6" id="pergunta6" style="display: none;">
+
+    <h2>6 - Qual é o nome da dimensão de origem de Dormammu?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Dimensão Negra</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Faltine</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Limbo</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Mojoverso</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 7 -->
+<div class="pergunta7" id="pergunta7" style="display: none;">
+
+    <h2>7 - Qual era o nome do primeiro hospedeiro humano conhecido do simbionte Venom nos quadrinhos?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Eddie Brock</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Peter Parker</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Flash Thompson</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Mac Gargan</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 8 -->
+<div class="pergunta8" id="pergunta8" style="display: none;">
+
+    <h2>8 - Qual entidade cósmica representa a personificação do esquecimento no universo Marvel?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Morte</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Eternidade</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">Oblivion</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Infinito</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 9 -->
+<div class="pergunta9" id="pergunta9" style="display: none;">
+
+    <h2>9 - Qual foi o nome da incursão que levou à destruição do universo principal da Terra-616 antes da criação do Mundo Bélico?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Incursão Final</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">A incursão final entre a Terra-616 e a Terra-1610</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Guerra dos Reis</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Guerra do Infinito</button>
+
+    </div>
+</div>
+
+<!-- PERGUNTA 10 -->
+<div class="pergunta10" id="pergunta10" style="display: none;">
+
+    <h2>10 - Qual entidade assumiu o controle do Tribunal Vivo após sua morte durante os acontecimentos de Guerras Secretas (2015)?</h2>
+
+    <div class="respostas">
+
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Doutor Destino</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Beyonder</button>
+        <button class="resposta" onclick="verificarResposta(this, 'certa')">The One Above All</button>
+        <button class="resposta" onclick="verificarResposta(this, 'errada')">Molecule Man</button>
+
+    </div>
+</div>
+
+     <script src="javaScript.js"></script>
+
+</div>
+   
+ <div id="mensagemErro" style="display: none;">
+
+    <h2>Ops! Você errou! 😢</h2>
+
+    <p>Não desista! Tente novamente.</p>
+
+    <button onclick="location.reload()">
+        Tente novamente!
+    </button>
+
+</div>
+
+<script src="javaScript.js"></script>
+
+</body>
+</html>
